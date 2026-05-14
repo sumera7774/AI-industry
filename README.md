@@ -1,4 +1,4 @@
-# 🚀 Artificial Intelligence-Driven Leadership and Strategic Decision-Making in Contemporary Organizations
+# The Impact of Artificial Intelligence on Strategic Decision-Making and Leadership Effectiveness in Modern Organizations
 
 *AI-Leadership-SDM* is a research-focused thesis project that explores how Artificial Intelligence (AI) transforms strategic decision-making and leadership effectiveness in modern organizations. The study investigates how AI improves decision quality, operational efficiency, employee productivity, innovation, and organizational growth while supporting responsible and ethical leadership practices.
 
