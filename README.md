@@ -4,15 +4,6 @@
 
 The research highlights that AI does not replace human leadership. Instead, AI strengthens leadership when combined with human judgment, ethical reasoning, communication, transparency, accountability, and human–AI collaboration.
 
-<p align="center">
-  <img src="./figures/conceptual-framework.png" alt="AI Leadership Framework" width="600"/>
-</p>
-
-<p align="center">
-  <b>AI • Leadership • Strategic Decision-Making • Human–AI Collaboration</b>
-</p>
-
----
 
 ## 🌟 Features
 
