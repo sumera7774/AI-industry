@@ -59,7 +59,7 @@ This study adopts a *quantitative research approach* using a descriptive and exp
 
 ### Sample Information
 
-- *Sample Size:* 2000 respondents
+- *Sample Size:* 600 respondents
 - *Sectors Covered:*
   - Education
   - Healthcare
